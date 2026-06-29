@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "961910221431",
+    "project_id": "milk-dairy-delivery-system",
+    "storage_bucket": "milk-dairy-delivery-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961910221431:android:e63b222796a8c76aaa7472",
+        "android_client_info": {
+          "package_name": "com.chakradhar.milkflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnzdGLkkJ2mhMJeuHZ7HDNtt4HPeWD9S0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
